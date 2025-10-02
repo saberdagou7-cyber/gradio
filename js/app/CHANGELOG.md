@@ -1,5 +1,11 @@
 # @self/app
 
+## 1.52.2-dev.0
+
+### Dependency updates
+
+- @gradio/core@0.29.2-dev.0
+
 ## 1.52.1
 
 ### Dependency updates

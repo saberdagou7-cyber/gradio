@@ -83,5 +83,7 @@
     "@gradio/vibeeditor": "0.2.3",
     "@gradio/video": "0.15.1"
   },
-  "changesets": []
+  "changesets": [
+    "cold-vans-turn"
+  ]
 }
